@@ -1,0 +1,22 @@
+{
+  "name": "page-speed-predeploy",
+  "owner": {
+    "name": "Fabio Padilha",
+    "email": "ti@makertechlabs.com.br"
+  },
+  "metadata": {
+    "description": "Marketplace for the page-speed-predeploy Claude Code skill."
+  },
+  "plugins": [
+    {
+      "name": "page-speed-predeploy",
+      "source": "./",
+      "description": "Claude Code skill for auditing webpage performance, Core Web Vitals, SEO, JSON-LD and rich results readiness before deployment.",
+      "author": {
+        "name": "Fabio Padilha",
+        "email": "ti@makertechlabs.com.br"
+      },
+      "version": "1.0.0"
+    }
+  ]
+}

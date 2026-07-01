@@ -2,8 +2,8 @@
   "name": "page-speed-predeploy",
   "version": "1.0.0",
   "description": "Claude Code skill for auditing webpage performance, Core Web Vitals, SEO, JSON-LD and rich results readiness before deployment.",
-  "author": "Fabio Padilha",
-  "skills": [
-    "skills/page-speed-predeploy"
-  ]
+  "author": {
+    "name": "Fabio Padilha",
+    "email": "ti@makertechlabs.com.br"
+  }
 }
